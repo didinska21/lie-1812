@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = 'If I get up now I still have time for a proper breakfast, I tell myself at 6:50, knowing full well breakfast is a biscuit eaten over the sink at 7:41.'
+ENTRY = "If I get up now I still have time for eggs on toast, I tell myself at 6:50, knowing full well breakfast is one biscuit over the sink at 7:41, crumbs in my slippers."
 
 
 def main() -> None:
